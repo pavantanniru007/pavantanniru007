@@ -19,11 +19,6 @@
 - **Version Control:** Git, GitHub
 - **Monitoring:** Prometheus, Grafana
 - **Operating Systems:** Linux
-
-### 📊 GitHub Stats
-
-<img align="center" src="https://github-readme-stats.vercel.app/api?username=UseLesss0&layout=compact&hide=html&theme=jolly" alt="GitHub Stats" />
-
 ---
 
 💻 *Automate everything. Break things. Fix things. Repeat.* 😎
