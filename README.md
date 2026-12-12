@@ -3,8 +3,6 @@
 ### 🚀 DevOps Engineer | 4.5+ Years of Experience
 
 **Cloud Infrastructure | CI/CD Automation | Containerization | Infrastructure as Code**
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/)
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github)](https://github.com/pavantanniru007)
 
 ---
