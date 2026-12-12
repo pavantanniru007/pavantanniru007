@@ -1,46 +1,23 @@
-# 👋 Hi, I'm Pavan Tanniru
+# 👋 Hi, I'm @UseLesss0
 
-### 🚀 DevOps Engineer | 4.5+ Years of Experience
+🚀 **DevOps Engineer | 4.5 Years of Experience**
 
-**Cloud Infrastructure | CI/CD Automation | Containerization | Infrastructure as Code**
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github)](https://github.com/pavantanniru007)
+- 👀 Interested in DevOps, Cloud Infrastructure, Automation & CI/CD.
+- 🌱 Currently exploring Kubernetes, Docker, Terraform, AWS, and DevSecOps.
+- 💼 4.5 years of experience in building, automating, deploying, and maintaining scalable infrastructure.
+- ⚙️ Working with CI/CD pipelines, Infrastructure as Code, containerization, cloud platforms, and monitoring.
+- 💞️ Looking to collaborate on DevOps, Cloud, and Open-Source projects.
+- 📫 Reach me: Let's connect through GitHub!
 
----
+### 🛠️ Tech Stack
 
-## 👨‍💻 About Me
+- **Cloud:** AWS
+- **CI/CD:** Jenkins, GitHub Actions
+- **Containers:** Docker, Kubernetes
+- **Infrastructure as Code:** Terraform, Ansible
+- **Scripting:** Python, Bash, Shell
+- **Version Control:** Git, GitHub
+- **Monitoring:** Prometheus, Grafana
+- **Operating Systems:** Linux
 
-DevOps Engineer with **4.5+ years of professional experience**, passionate about cloud infrastructure, automation, and building scalable deployment solutions.
-
-- 🚀 4.5+ years of DevOps experience.
-- ☁️ Cloud infrastructure and AWS.
-- ⚙️ CI/CD pipeline implementation and automation.
-- 🐳 Docker and Kubernetes.
-- 🏗️ Terraform and Ansible.
-- 🐧 Linux administration and Shell scripting.
-- 📊 Prometheus and Grafana.
-- 🤝 Open to DevOps and Cloud collaborations.
-
-## 🛠️ Technical Skills
-
-| Category | Technologies |
-|---|---|
-| Cloud | AWS |
-| CI/CD | Jenkins, GitHub Actions |
-| Containers | Docker, Kubernetes |
-| IaC | Terraform, Ansible |
-| Scripting | Python, Bash |
-| Version Control | Git, GitHub |
-| Monitoring | Prometheus, Grafana |
-| OS | Linux |
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=pavantanniru007&layout=compact&theme=merko&hide_border=true)
-
-## 🔥 GitHub Streak
-
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=pavantanniru007&theme=merko&hide_border=true)
-
----
-
-### ⚡ Automate Everything | Build Reliably | Deploy Continuously
-
-⭐ Thanks for visiting my profile!
+💻 *Automate everything. Break things. Fix things. Repeat.* 😎
