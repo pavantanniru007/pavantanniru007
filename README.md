@@ -35,14 +35,6 @@ DevOps Engineer with **4.5+ years of professional experience**, passionate about
 | Monitoring | Prometheus, Grafana |
 | OS | Linux |
 
-## 📈 GitHub Contribution Graph
-
-![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=pavantanniru007&theme=github-compact&hide_border=true)
-
-## 📊 GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=pavantanniru007&show_icons=true&theme=merko&hide_border=true)
-
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=pavantanniru007&layout=compact&theme=merko&hide_border=true)
 
 ## 🔥 GitHub Streak
